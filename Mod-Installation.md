@@ -10,4 +10,3 @@ If you're playing a modpack you found, go to their discord and ask for help and 
 
 If you are installing the mod manually: https://github.com/RobertSkalko/Age-of-Exile/wiki/Manual-Mod-Installation
 
-![](https://i.ibb.co/hDbSxc1/logo.png)
