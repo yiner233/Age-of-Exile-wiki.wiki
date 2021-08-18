@@ -11,5 +11,5 @@ Secondly, there's Stat requirements. Items will require different core stats to 
 *Warrior items will require Vitality/Strength
 *Ranger/Asassasin items will require Agility/Dexterity
 
-In short, depending on your [Talent Tree](https://github.com/RobertSkalko/Age-of-Exile/wiki/Talent-Tree), you will be able to equip different types of gear. You can also allocate stat points to fill the gaps.
+In short, depending on your [**Talent Tree**](https://github.com/RobertSkalko/Age-of-Exile/wiki/Talent-Tree), you will be able to equip different types of gear. You can also allocate stat points to fill the gaps.
 
