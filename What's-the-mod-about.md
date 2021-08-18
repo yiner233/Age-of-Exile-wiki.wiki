@@ -5,4 +5,3 @@ This mod is not very compatible with gear from other mods by default. This is by
 # How to play the mod?
 Well, you kill mobs and get combat experience. That levels you up and you gain stat and talent points. Now you can wear better gear, you get that gear by killing mobs. Very simple right? Well not exactly. If you are trying to game the mod you WILL have a hard time! Yes I know you players are smart and will want to go to level 50 mobs and kill them with lava, and power level yourselves super fast. Surely.. I the mod dev didn't think of that, right? :) Wrong! [Read here to make sure you aren't screwing yourself up.](https://github.com/RobertSkalko/Age-of-Exile/wiki/Why-am-I-not-getting-combat-EXP%3F)
 
-![](https://i.ibb.co/hDbSxc1/logo.png)
