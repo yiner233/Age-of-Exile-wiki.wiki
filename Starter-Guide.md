@@ -35,7 +35,7 @@ Age of Exile's mod id is "mmorpg", so just search @mmorpg in REI and you'll get 
 
 2. Put a skill gem in there 
 
-3.Use keybinds to cast spells! Press shift for 2nd hotbar.
+3. Use keybinds to cast spells! Press shift for 2nd hotbar.
 
-4.Cast it by using the appropriate weapon (must have age of exile stats). And done!
+4. Cast it by using the appropriate weapon (must have age of exile stats). And done!
 
