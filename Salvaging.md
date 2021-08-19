@@ -1,5 +1,6 @@
 | ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
 | - | - |
+
 Salvaging is a necessary gathering profession.
 
 The essence it produces is used in many recipes, and it's also a way to get rid of your unwanted gear.
