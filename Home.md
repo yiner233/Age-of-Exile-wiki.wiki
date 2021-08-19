@@ -1,3 +1,3 @@
 
-Welcome to the Age-of-Exile wiki!
+欢迎来到 Age-of-Exile wiki!
 
